@@ -167,11 +167,10 @@ El modo multijugador permite que varios jugadores se conecten al mismo entorno i
 | Elemento | Descripción |
 |-----------|--------------|
 | **Plataforma** | PC (Windows) |
-| **Motor** | LibGDX v1.12.1 |
-| **Lenguaje** | Java 8 update 241 |
-| **Resolución** | Escalable a diferentes pantallas |
+| **Motor** | LibGDX v1.13.1 |
+| **Lenguaje** | Java 8 o superior |
 | **Modo de juego** | Un jugador y multijugador (en red) |
-| **Controles** | Teclado / Pantalla táctil |
+| **Controles** | Teclado |
 | **Recursos externos** | Sprites, sonidos y música libres de derechos |
 
 ---
